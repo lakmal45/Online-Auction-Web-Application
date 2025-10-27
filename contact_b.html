@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact page</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+    <link rel="icon" type="image/x-icon" href="img/bidzone-logo.jpg" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <!-- Navbar Start -->
+    <div>
+      <div class="navbar">
+        <div class="logo">
+          <a href="#">
+            <span class="brand-primary">BID</span>
+            <span class="brand-secondary">ZONE</span>
+          </a>
+        </div>
+
+        <!-- Navigation Links -->
+        <nav class="nav-links">
+          <a href="index_b.php">Home</a>
+          <a href="phones.php">Shop</a>
+          <a href="about_b.html">About</a>
+          <a href="contact_b.html">Contact</a>
+        </nav>
+
+        <!-- Categories Dropdown -->
+        <div class="dropdown categories">
+          <div class="dropdown-button">
+            <i class="fas fa-bars"></i>
+            <span>Categories</span>
+            <i class="fas fa-angle-down"></i>
+          </div>
+          <div class="dropdown-menu">
+            <a href="phones.php">Mobile Phones</a>
+            <a href="laptops.php">Laptops</a>
+            <a href="watches.php">Watches</a>
+            <a href="cameras.php">Cameras</a>
+            <a href="speakers.php">Speakers</a>
+            <a href="accessories.php">Accessories</a>
+          </div>
+        </div>
+
+        <!-- Account Dropdown -->
+        <div class="dropdown account">
+          <div class="account-button">
+            My Account <i class="fas fa-angle-down"></i>
+          </div>
+          <div class="dropdown-menu">
+            <a href="register.html">Buyer Register</a>
+            <a href="login.html">Buyer Login</a>
+            <a href="register_s.html">Seller Register</a>
+            <a href="login_s.html">Seller Login</a>
+            <a href="register_a.html">Admin Register</a>
+            <a href="login_a.html">Admin Login</a>
+            <a href="register_p.html">Processor Register</a>
+            <a href="login_p.html">Processor Login</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Navbar End -->
+
+    <!-- Contact Start -->
+    <div class="contact-container">
+      <h2 class="section-title">Contact Us</h2>
+      <br />
+      <div class="contact-row">
+        <div class="contact-form">
+          <form name="sentMessage" id="contactForm" novalidate="novalidate">
+            <div class="form-group">
+              <input
+                type="text"
+                id="name"
+                placeholder="Your Name"
+                required="required"
+              />
+              <p class="help-block text-danger"></p>
+            </div>
+            <div class="form-group">
+              <input
+                type="email"
+                id="email"
+                placeholder="Your Email"
+                required="required"
+              />
+              <p class="help-block text-danger"></p>
+            </div>
+            <div class="form-group">
+              <input
+                type="text"
+                id="subject"
+                placeholder="Subject"
+                required="required"
+              />
+              <p class="help-block text-danger"></p>
+            </div>
+            <div class="form-group">
+              <textarea
+                rows="8"
+                id="message"
+                placeholder="Message"
+                required="required"
+              ></textarea>
+              <p class="help-block text-danger"></p>
+            </div>
+            <div>
+              <button type="submit" id="sendMessageButton">Send Message</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Map & Contact Details Section -->
+        <div class="contact-info">
+          <div class="map-container">
+            <iframe
+              style="width: 100%; height: 250px"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63351.98739395603!2d79.93872726771758!3d6.908271652548389!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae25201a70b8e2f%3A0xa929e41a02b1b634!2sMalabe%2C%20Sri%20Lanka!5e0!3m2!1sen!2slk!4v1695635290123!5m2!1sen!2slk"
+            ></iframe>
+          </div>
+          <div class="contact-details">
+            <p>
+              <i class="fa fa-map-marker-alt"></i> 123, Jayasiri Road, Malabe
+            </p>
+            <p><i class="fa fa-envelope"></i> bidzone@gmail.com</p>
+            <p><i class="fa fa-phone-alt"></i> 0771239876</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Contact End -->
+
+    <!-- Footer Start -->
+    <div class="footer-container">
+      <div class="footer-content">
+        <div class="footer-col">
+          <h5 class="footer-title">Get In Touch</h5>
+          <p>
+            Online auction system is basically a web-based application where
+            sellers sell their products and buyers bid for the products they
+            want to buy.
+          </p>
+          <br /><br />
+          <p><i class="fa fa-map-marker-alt"></i>123, Jayasiri Road, Malabe</p>
+          <p><i class="fa fa-envelope"></i>bidzone@gmail.com</p>
+          <p><i class="fa fa-phone-alt"></i>0771239876</p>
+        </div>
+        <div class="footer-col">
+          <h5 class="footer-title">Quick Shop</h5>
+          <ul class="footer-links">
+            <li>
+              <a href="index_b.php"><i class="fa fa-angle-right"></i> Home</a>
+            </li>
+            <li>
+              <a href="phones.php"
+                ><i class="fa fa-angle-right"></i> Our Shop</a
+              >
+            </li>
+            <li>
+              <a href="contact_b.html"
+                ><i class="fa fa-angle-right"></i> Contact Us</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5 class="footer-title">My Account</h5>
+          <ul class="footer-links">
+            <li>
+              <a href="index_b.php"><i class="fa fa-angle-right"></i> Home</a>
+            </li>
+            <li>
+              <a href="phones.php"
+                ><i class="fa fa-angle-right"></i> Our Shop</a
+              >
+            </li>
+            <li>
+              <a href="contact_b.html"
+                ><i class="fa fa-angle-right"></i> Contact Us</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5 class="footer-title">Newsletter</h5>
+          <p>Getting users to complete a signup form is no easy task</p>
+          <h6 class="footer-title">Follow Us</h6>
+          <div class="social-icons">
+            <a href="#" class="social-btn"
+              ><i class="fab fa-twitter fa-2x"></i
+            ></a>
+            <a href="#" class="social-btn"
+              ><i class="fab fa-facebook-f fa-2x"></i
+            ></a>
+            <a href="#" class="social-btn"
+              ><i class="fab fa-linkedin-in fa-2x"></i
+            ></a>
+            <a href="#" class="social-btn"
+              ><i class="fab fa-instagram fa-2x"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Powered By WE_Group_07</p>
+        <img
+          src="img/payments.png"
+          alt="Payment Methods"
+          class="footer-payments"
+        />
+      </div>
+    </div>
+    <!-- Footer End -->
+
+    <!-- Template Javascript -->
+    <script src="js/script.js"></script>
+  </body>
+</html>

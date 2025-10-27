@@ -1,0 +1,12 @@
+
+Online Auction system MLB_WE.01.02_07 Project
+
+This is our project folder. all code files are includeed in the MLB_WE.01.02_07 folder
+(html and php files). js code files are included in js folder and css files are included css 
+folder. all members css code are included in styles.css file and js code are included script.js 
+
+our database query is included in database folder and all images are inlcuded in img folder.
+section of member folder is all members individual code in our web page.
+
+runing url:- http://localhost/MLB_WE.01.02_07/index.html
+
